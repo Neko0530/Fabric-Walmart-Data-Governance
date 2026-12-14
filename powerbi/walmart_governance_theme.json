@@ -1,0 +1,364 @@
+{
+ "name": "Walmart Governance Admin v2",
+ "dataColors": [
+  "#0071CE",
+  "#1E88E5",
+  "#76B7F2",
+  "#FFC220",
+  "#F47321",
+  "#4CAF50",
+  "#004C91",
+  "#9CC9F5",
+  "#E8505B",
+  "#7E57C2"
+ ],
+ "background": "#FFFFFF",
+ "foreground": "#041E42",
+ "tableAccent": "#0071CE",
+ "good": "#2E9E5B",
+ "bad": "#D64545",
+ "neutral": "#FFC220",
+ "textClasses": {
+  "callout": {
+   "fontSize": 34,
+   "fontFace": "DIN",
+   "color": "#041E42"
+  },
+  "title": {
+   "fontSize": 14,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#041E42"
+  },
+  "header": {
+   "fontSize": 12,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#041E42"
+  },
+  "label": {
+   "fontSize": 11,
+   "fontFace": "Segoe UI",
+   "color": "#4A5A70"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "background": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#D3E1F2"
+       }
+      },
+      "radius": 12
+     }
+    ],
+    "visualHeader": [
+     {
+      "show": false
+     }
+    ],
+    "dropShadow": [
+     {
+      "show": true,
+      "preset": "Custom",
+      "color": {
+       "solid": {
+        "color": "#9AA5B1"
+       }
+      },
+      "transparency": 85,
+      "shadowBlur": 6,
+      "shadowDistance": 1,
+      "shadowSpread": 0,
+      "position": "Outer",
+      "angle": 90
+     }
+    ],
+    "visualTooltip": [
+     {
+      "show": true
+     }
+    ],
+    "title": [
+     {
+      "show": true,
+      "fontColor": {
+       "solid": {
+        "color": "#041E42"
+       }
+      },
+      "fontSize": 14,
+      "fontFamily": "'Segoe UI Semibold', wf_segoe-ui_semibold, helvetica, arial, sans-serif",
+      "alignment": "left"
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#EAF1FA"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outspace": [
+     {
+      "color": {
+       "solid": {
+        "color": "#DCE7F5"
+       }
+      },
+      "transparency": 0
+     }
+    ]
+   }
+  },
+  "card": {
+   "*": {
+    "labels": [
+     {
+      "color": {
+       "solid": {
+        "color": "#1F2933"
+       }
+      },
+      "fontSize": 30
+     }
+    ],
+    "categoryLabels": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#3E4C59"
+       }
+      },
+      "fontSize": 12
+     }
+    ]
+   }
+  },
+  "tableEx": {
+   "*": {
+    "columnHeaders": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "backColor": {
+       "solid": {
+        "color": "#0071CE"
+       }
+      },
+      "bold": true,
+      "fontFamily": "Segoe UI Semibold"
+     }
+    ],
+    "grid": [
+     {
+      "gridHorizontal": true,
+      "gridHorizontalColor": {
+       "solid": {
+        "color": "#E4E8EE"
+       }
+      },
+      "textSize": 11
+     }
+    ],
+    "values": [
+     {
+      "fontFamily": "Segoe UI",
+      "fontColor": {
+       "solid": {
+        "color": "#041E42"
+       }
+      },
+      "backColorSecondary": {
+       "solid": {
+        "color": "#F4F8FD"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "textbox": {
+   "*": {
+    "background": [
+     {
+      "show": false
+     }
+    ],
+    "dropShadow": [
+     {
+      "show": false
+     }
+    ],
+    "border": [
+     {
+      "show": false
+     }
+    ]
+   }
+  },
+  "shape": {
+   "*": {
+    "dropShadow": [
+     {
+      "show": false
+     }
+    ],
+    "fill": [
+     {
+      "show": true,
+      "fillColor": {
+       "solid": {
+        "color": "#041E42"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outline": [
+     {
+      "show": false
+     }
+    ],
+    "border": [
+     {
+      "show": false
+     }
+    ],
+    "background": [
+     {
+      "show": false
+     }
+    ]
+   }
+  },
+  "pageNavigator": {
+   "*": {
+    "dropShadow": [
+     {
+      "show": false
+     }
+    ],
+    "background": [
+     {
+      "show": false
+     }
+    ],
+    "fill": [
+     {
+      "show": true,
+      "fillColor": {
+       "solid": {
+        "color": "#FFFFFF"
+       }
+      },
+      "transparency": 100
+     }
+    ],
+    "text": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#1F2933"
+       }
+      },
+      "fontSize": 11,
+      "horizontalAlignment": "left"
+     }
+    ],
+    "outline": [
+     {
+      "show": false
+     }
+    ],
+    "border": [
+     {
+      "show": false
+     }
+    ]
+   },
+   "selected": {
+    "fill": [
+     {
+      "show": true,
+      "fillColor": {
+       "solid": {
+        "color": "#E8F1FB"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "text": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#0071CE"
+       }
+      },
+      "bold": true
+     }
+    ]
+   }
+  },
+  "basicShape": {
+   "*": {
+    "dropShadow": [
+     {
+      "show": false
+     }
+    ],
+    "fill": [
+     {
+      "show": true,
+      "fillColor": {
+       "solid": {
+        "color": "#041E42"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outline": [
+     {
+      "show": false
+     }
+    ],
+    "border": [
+     {
+      "show": false
+     }
+    ],
+    "background": [
+     {
+      "show": false
+     }
+    ]
+   }
+  }
+ }
+}
