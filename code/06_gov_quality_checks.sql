@@ -28,9 +28,10 @@ WITH checks AS (
     FROM bronze_retail_txn AS b
 
     UNION ALL
-    -- 3. an extra index column from the export that is always empty
-    SELECT 'bronze_retail_txn', 'Bronze', 'Completeness', 'Column unnamed_0 is always empty',
-           COUNT(*), SUM(CASE WHEN b.unnamed_0 IS NULL THEN 1 ELSE 0 END)
+    -- 3. an extra index column from the export that is completely empty
+    --    This is ONE problem with the file, so we count it once (not once per row).
+    SELECT 'bronze_retail_txn', 'Bronze', 'Completeness', 'Empty column unnamed_0 (counted once)',
+           1, CASE WHEN COUNT(b.unnamed_0) = 0 THEN 1 ELSE 0 END
     FROM bronze_retail_txn AS b
 
     UNION ALL
