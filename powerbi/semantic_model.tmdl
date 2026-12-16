@@ -44,6 +44,9 @@ createOrReplace
 		measure 'Trusted Layer Quality' = DIVIDE(CALCULATE(COUNTROWS(gov_dq_checks), gov_dq_checks[status] = "Pass", gov_dq_checks[layer] IN {"Silver", "Gold"}), CALCULATE(COUNTROWS(gov_dq_checks), gov_dq_checks[layer] IN {"Silver", "Gold"}))
 			formatString: 0%
 
+		/// Raw Issues Found as text, so the new card shows the exact number (4,635) instead of 5K
+		measure 'Raw Issues' = FORMAT([Raw Issues Found], "#,0")
+
 	ref table gov_quality_by_month
 
 		/// Raw retail rows received
@@ -85,6 +88,28 @@ createOrReplace
 		/// Online profit as a share of online sales
 		measure 'Profit Margin' = DIVIDE([Online Profit], [Online Sales])
 			formatString: 0.0%
+
+	ref table gov_retail_reconciliation
+
+		/// Rows in the raw retail file
+		measure 'Raw Rows Received' = CALCULATE(SUM(gov_retail_reconciliation[row_count]), gov_retail_reconciliation[outcome] = "Received")
+			formatString: #,0
+
+		/// Rows removed during cleaning (missing values + duplicates)
+		measure 'Rows Dropped' = CALCULATE(SUM(gov_retail_reconciliation[row_count]), gov_retail_reconciliation[outcome] = "Dropped")
+			formatString: #,0
+
+		/// Sales value in the removed rows
+		measure 'Sales Dropped' = CALCULATE(SUM(gov_retail_reconciliation[sales_value]), gov_retail_reconciliation[outcome] = "Dropped")
+			formatString: $#,0
+
+		/// Share of raw sales value that is kept in silver
+		measure 'Sales Kept %' = CALCULATE(SUM(gov_retail_reconciliation[share_of_raw_sales]), gov_retail_reconciliation[outcome] = "Kept total")
+			formatString: 0.00%
+
+		/// Sales value for the four groups only (no totals), used by the bar chart
+		measure 'Sales by Group' = CALCULATE(SUM(gov_retail_reconciliation[sales_value]), gov_retail_reconciliation[outcome] IN {"Dropped", "Kept"})
+			formatString: $#,0
 
 	role 'West Region Manager'
 		modelPermission: read
